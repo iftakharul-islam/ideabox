@@ -86,6 +86,17 @@ php artisan serve
 
 Navigate to http://localhost:8000 in your web browser to view the application.
 
+### Running with Docker
+
+Prefer containers? A full local stack (app, Vite, MySQL, Redis, Mailpit) and a
+production image are included:
+
+```bash
+docker compose up --build      # http://localhost:8000
+```
+
+See [docker/README.md](docker/README.md) for the production image and details.
+
 ### Contributing
 
 Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated.
